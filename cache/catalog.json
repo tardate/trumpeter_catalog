@@ -16061,6 +16061,78 @@
       "code": "05376",
       "name": "HMS Renown Battle-cruiser 1942",
       "scale": "1:350"
+    },
+    "01091": {
+      "category": "Armor",
+      "url": "/index.php?g=home&m=product&a=show&id=4223&l=en",
+      "image_url": "/Uploads/202611/6b08f128bcb53.jpg",
+      "code": "01091",
+      "name": "Iron Dome Air Defense System Based on M1120A4 HEMTT",
+      "scale": "1:35"
+    },
+    "00968": {
+      "category": "Armor",
+      "url": "/index.php?g=home&m=product&a=show&id=4217&l=en",
+      "image_url": "/Uploads/202609/6abb1bb497c7f.jpg",
+      "code": "00968",
+      "name": "German Leopard2A6 MBT",
+      "scale": "1:16"
+    },
+    "05857": {
+      "category": "Plane",
+      "url": "/index.php?g=home&m=product&a=show&id=4225&l=en",
+      "image_url": "/Uploads/202611/6b08f2729d147.jpg",
+      "code": "05857",
+      "name": "JH-7A Flying Leopard",
+      "scale": "1:48"
+    },
+    "05846": {
+      "category": "Plane",
+      "url": "/index.php?g=home&m=product&a=show&id=4221&l=en",
+      "image_url": "/Uploads/202610/6ae3091295f9d.jpg",
+      "code": "05846",
+      "name": "Buccaneer S.2B",
+      "scale": "1:48"
+    },
+    "07334": {
+      "category": "Plane",
+      "url": "/index.php?g=home&m=product&a=show&id=4215&l=en",
+      "image_url": "/Uploads/202609/6abb1ac6f37f3.jpg",
+      "code": "07334",
+      "name": "F-18E Super Hornet",
+      "scale": "150MM"
+    },
+    "07335": {
+      "category": "Plane",
+      "url": "/index.php?g=home&m=product&a=show&id=4213&l=en",
+      "image_url": "/Uploads/202609/6abb19f248cdf.jpg",
+      "code": "07335",
+      "name": "Chinese J-20 Mighty Dragon",
+      "scale": "150MM"
+    },
+    "07336": {
+      "category": "Plane",
+      "url": "/index.php?g=home&m=product&a=show&id=4211&l=en",
+      "image_url": "/Uploads/202609/6abb17894543c.jpg",
+      "code": "07336",
+      "name": "F-22A Raptor",
+      "scale": "150MM"
+    },
+    "07337": {
+      "category": "Plane",
+      "url": "/index.php?g=home&m=product&a=show&id=4209&l=en",
+      "image_url": "/Uploads/202609/6abb15708d029.jpg",
+      "code": "07337",
+      "name": "F-35 Lightning",
+      "scale": "150MM"
+    },
+    "06754": {
+      "category": "Ship",
+      "url": "/index.php?g=home&m=product&a=show&id=4219&l=en",
+      "image_url": "/Uploads/202610/6ae3066625897.jpg",
+      "code": "06754",
+      "name": "USS Midway CV-41",
+      "scale": "1:700"
     }
   }
 }
