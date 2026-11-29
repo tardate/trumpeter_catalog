@@ -28,8 +28,9 @@
       ).draw();
 
       var scale = $('select#scale_equals', 'form.search').val();
+      var scale_regex = scale ? '^' + scale + '$' : '';
       instance.catalog_table.DataTable().column(1).search(
-        scale, false, false
+        scale_regex, true, false
       ).draw();
 
       var category = $('select#category_equals', 'form.search').val();
